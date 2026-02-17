@@ -1,0 +1,79 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <title>mailmail | ログインが必要な理由</title>
+    <style>
+        :root { --primary: #4C97FF; --bg: #f4f7f9; }
+        body { font-family: 'Segoe UI', system-ui, sans-serif; background: var(--bg); color: #444; line-height: 1.8; margin: 0; padding: 0; }
+        .wrapper { max-width: 650px; margin: 60px auto; padding: 0 20px; }
+        
+        .guide-card { background: white; padding: 50px; border-radius: 30px; box-shadow: 0 20px 50px rgba(0,0,0,0.05); border: 1px solid #eee; position: relative; overflow: hidden; }
+        .guide-card::before { content: ""; position: absolute; top: 0; left: 0; width: 100%; height: 8px; background: var(--primary); }
+        
+        .logo-area { text-align: center; margin-bottom: 30px; }
+        .logo-text { color: var(--primary); font-weight: 900; font-size: 32px; letter-spacing: -1px; }
+        
+        h1 { font-size: 24px; color: #333; text-align: center; margin-bottom: 40px; }
+        .site-name-display { color: var(--primary); font-weight: bold; border-bottom: 2px solid var(--primary); padding: 0 5px; }
+        
+        h2 { font-size: 18px; color: #333; margin-top: 35px; display: flex; align-items: center; }
+        h2::before { content: "●"; color: var(--primary); margin-right: 10px; font-size: 14px; }
+        
+        .alert-box { background: #fff5f5; border: 1px solid #ffcccc; padding: 20px; border-radius: 15px; margin: 25px 0; color: #d32f2f; font-size: 14px; }
+        .btn-action { display: block; width: fit-content; margin: 40px auto 0; padding: 15px 45px; background: var(--primary); color: white; border: none; border-radius: 50px; font-weight: bold; cursor: pointer; text-decoration: none; transition: 0.3s; }
+        .btn-action:hover { transform: translateY(-3px); box-shadow: 0 10px 20px rgba(76, 151, 255, 0.3); }
+        
+        footer { text-align: center; margin-top: 40px; font-size: 12px; color: #bbb; }
+    </style>
+</head>
+<body>
+
+<div class="wrapper">
+    <div class="guide-card">
+        <div class="logo-area">
+            <div class="logo-text">mailmail</div>
+        </div>
+
+        <h1>アクセス制限に関するお知らせ</h1>
+
+        <p>現在、あなたがアクセスしようとしているサイト<br>「<span id="target-site-name" class="site-name-display">読み込み中...</span>」<br>は、セキュリティ強化のため **mailmail 認証システム** を導入しました。</p>
+
+        <div class="alert-box">
+            <strong>⚠️ 以前まで普通にアクセスできていた方へ</strong><br>
+            本サイトは不特定多数への公開から、mailmailアカウントを持つ利用者限定のクローズドサービスへと移行しました。そのため、現在はログインなしで閲覧することができません。
+        </div>
+
+        <h2>なぜログインが必要なのですか？</h2>
+　　　　<p>本サイトはセキュリティ強化のためこの方法を導入しました</p>
+	    <h2>これ以外に方法はないのですか</h2>
+		<p>残念ながら現在この他の方法がございません</p>
+        <h2>どうすれば閲覧できますか？</h2>
+　　　　<p>まずログイン画面の新規登録をタップします</p>
+	    <p>次に表示されたページの【登録】ボタンを押します</p>
+		<p>画面に従って手続きを進めます</p>
+		<p>アカウントの登録が完了したらそのIDとパスワードでログインできます</p>
+		<h2>パスワードを忘れました</h2>
+		<h3>そのような場合以下の方法をお取り下さい</h3>
+        <p>新しいアカウントを作成する</p>
+		<p>現在その他認証法を開発中です</p>
+    </div>
+
+    <footer>
+        &copy; mailmail Security Cluster.
+    </footer>
+</div>
+
+<script>
+    // --- 🛠️ ここでサイト名を自由に変えられます ---
+    const CONFIG = {
+        siteName: "kaiprogran" // ←ここを書き換えるだけ！
+    };
+
+    // 画面にサイト名を反映
+    document.getElementById('target-site-name').innerText = CONFIG.siteName;
+</script>
+
+</body>
+</html>
